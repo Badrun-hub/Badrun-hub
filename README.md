@@ -26,40 +26,7 @@
 
 <br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- TENTANG SAYA -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWJ6b3FvcGx1NzU5NzN6bG83a3A2dXl5NWJ0Z3ZkZHhvcHM5NzF1dCZlcD12MV9pbnRlcm5hbGdfZ2lmX2J5X2lkJmN0PWc/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding gif" />
-
-### 👨‍💻 Tentang Saya
-
-```javascript
-const badrun = {
-  lokasi: "Lombok, Nusa Tenggara Barat 🌴",
-  fokus: "Skripsi Machine Learning + Web Dev",
-  passions: [
-    "Full-Stack Development",
-    "Machine Learning & Computer Vision",
-    "3D Modeling & Animation (Blender)",
-    "Industrial Technology"
-  ],
-  saat_ini: "Mengerjakan Sign Language Recognition 🤟",
-  moto: "Build things that matter. Ship it. Repeat.",
-};
-```
-
-<br/>
-
-- 🔭 Sedang mengerjakan **Sign Language Recognition** dengan Python & CV
-- 🌱 Mendalami **Machine Learning** untuk tugas akhir
-- 💼 Membangun **aplikasi web** full-stack untuk kebutuhan nyata
-- 🎨 Hobi eksplorasi **3D art** di Blender di waktu luang
-- ⚡ Fun fact: Kode terbaik saya lahir jam 2 pagi ☕
-
-<br/><br/>
-
----
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- TECH STACK -->
