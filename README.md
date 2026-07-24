@@ -18,7 +18,7 @@
 <!-- BADGES STATUS -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Lombok,_Indonesia-0f0c29?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/📍_Indonesia-0f0c29?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/🎓_Student_&_Developer-302b63?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/🔬_ML_Researcher-24243e?style=for-the-badge&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=Badrun-hub&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS" />
